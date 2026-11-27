@@ -2,7 +2,7 @@
 # ==============================================================================
 # ==============================================================================
 from django.contrib import admin
-from accounts.models import User
+from accounts.models import User, EmployeeProfile, EmployeeAttendance
 from django.contrib.auth.models import Permission
 # ==============================================================================
 
@@ -11,6 +11,8 @@ from django.contrib.auth.models import Permission
 # User Admin
 # ==============================================================================
 admin.site.register(User)
+admin.site.register(EmployeeProfile)
+admin.site.register(EmployeeAttendance)
 # ==============================================================================
 
 # ==============================================================================

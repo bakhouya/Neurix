@@ -37,7 +37,7 @@ class User(AbstractUser):
     id          = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False, unique=True)
     email       = models.EmailField(unique=True)
     full_name   = models.CharField(max_length=255)
-    phone       = models.CharField(max_length=20, blank=True)
+    phone       = models.CharField(unique=True, max_length=20, blank=True)
     role        = models.CharField(max_length=20, choices=Role.choices, default=Role.CLIENT)
 
     is_busy = models.BooleanField(default=False, db_index=True)
