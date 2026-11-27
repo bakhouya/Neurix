@@ -40,8 +40,19 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
 
     "rest_framework",
+    "drf_spectacular",
     "django_filters",
     "corsheaders",
+
+    "accounts",
+    "visitors",
+    "web_settings",
+    "contents",
+    "portfolio",
+    "catalogs",
+    "projects",
+    "booking",
+    "notifications",
 ]
 # ---------------------------------------------------------------------------------------
   
@@ -91,6 +102,7 @@ REST_FRAMEWORK = {
 
 
 ROOT_URLCONF = 'config.urls'
+AUTH_USER_MODEL = 'accounts.User'
 
 # ---------------------------------------------------------------------------------------
 # ---------------------------------------------------------------------------------------

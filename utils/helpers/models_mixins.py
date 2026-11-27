@@ -59,6 +59,7 @@ class UploadTo:
         path = f"{self.folder}/{now.year}/{now.month}/{now.day}"
         return f"{path}/{new_filename}"
 
+# call self Class UploadTo
 def upload_to(folder):
     return UploadTo(folder)
 # =============================================================================
